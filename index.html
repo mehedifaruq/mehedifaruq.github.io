@@ -154,6 +154,40 @@ header .wrap{max-width:1220px}nav{gap:15px}
 .who.chief .pr{text-align:left}.who.chief>div{margin:0;max-width:560px}.who.chief p{margin-left:0;margin-right:0}.who.chief .av{width:190px;height:190px}
 @media (max-width:720px){.who.chief{flex-direction:column;gap:16px;padding:24px 18px;text-align:center}.who.chief .pr{text-align:center}.who.chief .av{width:140px;height:140px}}
 .prof{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 0}.hero .prof a,.prof a{font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 18px}.prof a:hover{border-color:var(--accent)}
+
+/* ===== green theme + mobile polish ===== */
+:root{--bg:#F5F8F3;--surface:#fff;--ink:#14231B;--muted:#54655B;--line:#D7E2D8;--accent:#1B6B47;--aink:#fff;--wait:#9A6A12;--band:#E7F0E8;--deep:#14452F;--shade:0 1px 2px rgba(15,45,30,.06),0 10px 28px rgba(15,45,30,.09)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1511;--surface:#15211A;--ink:#E6EEE8;--muted:#9DB0A4;--line:#263A2D;--accent:#6FCF97;--aink:#07140C;--wait:#E3BE62;--band:#0A110D;--deep:#0F3524;--shade:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#0D1511;--surface:#15211A;--ink:#E6EEE8;--muted:#9DB0A4;--line:#263A2D;--accent:#6FCF97;--aink:#07140C;--wait:#E3BE62;--band:#0A110D;--deep:#0F3524;--shade:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35)}
+body{background-color:var(--bg);background-image:linear-gradient(180deg,color-mix(in srgb,var(--accent) 11%,var(--bg)),var(--bg) 560px);background-repeat:no-repeat}
+header{background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.brand b,h1 b{color:var(--accent)}nav a:hover,nav a.on{color:var(--accent)}
+.hero img{border:4px solid var(--surface);box-shadow:0 12px 34px rgba(15,70,45,.25)}
+h2{position:relative;padding-bottom:14px}h2::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:3px;border-radius:2px;background:var(--accent)}
+.big-g{border-bottom-color:var(--accent)}
+#research .proj{box-shadow:var(--shade)}#research .proj:hover,#research .proj:focus-within{box-shadow:0 2px 4px rgba(15,45,30,.1),0 18px 44px rgba(15,45,30,.18)}
+.box h3,.who .pr,.th span{color:var(--accent)}
+#contact{--band:var(--deep);color:#EAF4EC}
+#contact h2{color:#fff}#contact h2::after{background:#8FD9AB}#contact .sub{color:#C5DBCB}
+#contact .big{background:#fff;border-color:transparent;color:var(--accent);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+:root[data-theme="dark"] #contact .big{background:var(--surface)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #contact .big{background:var(--surface)}}
+#contact .prof a{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}#contact .prof a:hover{background:#fff;color:#14452F;border-color:#fff}
+footer{background:var(--deep);border:0;color:#A9C2B1}
+@media (max-width:720px){
+header .wrap{padding-top:8px;column-gap:8px}.brand{font-size:18px}#theme{width:36px;height:36px}
+nav{width:calc(100% + 40px)!important;margin:0 -20px;padding:0 20px;gap:20px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+nav a{padding:10px 0;font-size:15px}nav::after{content:"";flex:none;width:28px}
+.wrap{padding:0 20px}.hero{padding:28px 0 36px}.hero img{max-width:150px}h1{font-size:32px}.hero p{font-size:16.5px}
+.btn{padding:12px 20px}h2{font-size:25px}section{padding:40px 0}
+.pf button,.gf button{padding:8px 16px}
+#contact .big{display:block;padding:16px 18px;font-size:19px}
+}
+
+/* justified body text */
+.hero p,.sub,dd,.box p,details p,.who p,.news span,.xp p{text-align:justify;text-justify:inter-word;hyphens:manual}
+@media (max-width:720px){.hero p,.sub,dd,.box p,details p,.who p,.news span,.xp p{hyphens:auto;-webkit-hyphens:auto}}
+.post p,.post .ex,.post summary,.role{text-align:left;hyphens:manual}
 </style></head>
 <body><header><div class="wrap"><a class="brand" href="#home">Mehedi Hasan <b>Faruq</b></a><nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#conferences">Conferences</a><a href="#collaborators">Collaborators</a><a href="#training">Training</a><a href="#news">News</a><a href="#blog">Blog</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav><button type="button" id="theme" aria-label="Switch between light and dark theme">◐</button></div></header>
 <main class="wrap">
